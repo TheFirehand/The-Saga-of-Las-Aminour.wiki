@@ -1,0 +1,1 @@
+Andrew Dahlke won a Las Aminour election with [Aaron Firehand](https://github.com/TheFirehand/The-Saga-of-Las-Aminour/wiki/Aaron-Firehand-(Doomcolt)). Andrew had the supernatural ability of finding people, so Aaron had Andrew find the rightful queen to gain peace of mind.
