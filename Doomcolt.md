@@ -1,1 +1,1 @@
-Doomcolt is a reality in which Aaron Firehand became the president of Las Aminour.
+Doomcolt is a reality in which [Aaron Firehand](https://github.com/TheFirehand/The-Saga-of-Las-Aminour/wiki/Aaron-Firehand-(Doomcolt)) became the president of Las Aminour.
