@@ -1,1 +1,2 @@
 Welcome to the The Saga of Las Aminour wiki!
+Most of the wiki is [Aaron Firehand](https://github.com/TheFirehand/The-Saga-of-Las-Aminour/wiki/Aaron-Firehand-(Doomcolt))’s view of the multiverse, but there is plenty of overlap.
