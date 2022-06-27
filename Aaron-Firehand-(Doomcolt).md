@@ -1,2 +1,2 @@
-Alongside Andrew Dahlke, Aaron Firehand won the 4th Semiannual Las Aminour Election; Simon Ulcrates and James Bronzeheart had been running mates.
+Alongside [Andrew Dahlke](https://github.com/TheFirehand/The-Saga-of-Las-Aminour/wiki/Andrew-Dahlke), Aaron Firehand won the 4th Semiannual Las Aminour Election; Simon Ulcrates and James Bronzeheart had been running mates.
 After his presidential speech, Andrew saw into the future that the Rightful Queen would appear in the town of New Mibeji. So Aaron sent a clone into the past to begin a reputation for itself.
